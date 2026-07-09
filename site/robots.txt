@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chander06.github.io/campoleonevini/sitemap.xml
